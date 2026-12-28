@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#030303" />
+  <meta name="description" content="A little coding-language surprise for Tithi." />
+  <title>For Tithi ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page" id="page">
+    <div class="topline"><span class="live-dot"></span><span> A LITTLE DIGITAL SURPRISE</span></div>
+    <section class="screen" aria-label="ASCII eye video">
+      <div class="pov" id="pov">POV: It's just a Coding Language</div>
+      <div class="code-window" id="codeWindow" aria-hidden="true">
+        <div class="window-bar"><i></i><i></i><i></i><span>eye.py — Visual Studio Code</span></div>
+        <div class="code-body" id="codeBody"></div>
+      </div>
+      <div class="but" id="but">But:</div>
+      <div class="ascii-wrap" id="asciiWrap">
+        <canvas id="ascii" aria-label="Animated colourful ASCII portrait"></canvas>
+      </div>
+      <div class="scanline"></div>
+    </section>
+    <button class="sound-prompt" id="soundPrompt" type="button" aria-label="Tap to play the music">
+      <span class="tap-icon">↗</span>
+      <span class="prompt-copy"><strong id="promptTitle">Tap on Screen, Tithi</strong><small id="promptSub">turn the sound on</small></span>
+      <span class="sound-state" id="soundState">SOUND OFF</span>
+    </button>
+    <div class="footer">MADE FOR TITHI <span>♥</span></div>
+  </main>
+
+  <video id="sourceVideo" autoplay playsinline muted loop preload="auto">
+    <source src="assets/tithi-eyes.mp4" type="video/mp4" />
+  </video>
+  <audio id="music" preload="auto" loop>
+    <source src="assets/tithi-song.mp3" type="audio/mpeg" />
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
